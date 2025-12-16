@@ -1,0 +1,7 @@
+[workspace]
+members = [
+    "aoc_lib",
+    "day01",
+    "day02",
+]
+resolver = "2"
